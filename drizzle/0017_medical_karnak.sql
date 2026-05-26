@@ -1,0 +1,1 @@
+ALTER TABLE "sales_products" ALTER COLUMN "discount" DROP NOT NULL;

@@ -1,0 +1,1 @@
+ALTER TABLE "sales_products" ADD COLUMN "discount" integer NOT NULL;

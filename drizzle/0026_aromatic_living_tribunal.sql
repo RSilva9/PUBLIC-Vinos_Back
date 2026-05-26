@@ -1,0 +1,2 @@
+ALTER TABLE "sales_products" ADD COLUMN "deposit_id" integer NOT NULL;--> statement-breakpoint
+ALTER TABLE "sales_products" ADD CONSTRAINT "sales_products_deposit_id_deposits_id_fk" FOREIGN KEY ("deposit_id") REFERENCES "public"."deposits"("id") ON DELETE no action ON UPDATE no action;

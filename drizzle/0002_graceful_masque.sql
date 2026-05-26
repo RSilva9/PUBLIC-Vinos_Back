@@ -1,0 +1,1 @@
+ALTER TABLE "products" ADD COLUMN "code" varchar(20) NOT NULL;

@@ -1,0 +1,1 @@
+ALTER TABLE "suppliers" RENAME COLUMN "bank" TO "payment_contact";

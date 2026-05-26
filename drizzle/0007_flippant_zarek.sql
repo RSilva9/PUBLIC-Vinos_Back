@@ -1,0 +1,1 @@
+ALTER TABLE "purchases_products" ADD COLUMN "unit_price" integer NOT NULL;
